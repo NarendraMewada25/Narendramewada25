@@ -1,16 +1,17 @@
-## Hi there 👋
+Hi, I'm Narendra Singh Mewada 👋
 
-<!--
-**NarendraMewada25/Narendramewada25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 I am a student at VIT Bhopal, currently pursuing an Integrated M.Tech in Artificial Intelligence and Machine Learning, with an expected graduation year of 2030.
 
-Here are some ideas to get you started:
+💻 I am interested in programming, AI, and emerging technologies. I am currently learning and building my skills in coding and problem-solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 My goal is to become a skilled AI/ML engineer and work on real-world projects that solve meaningful problems.
+
+🔧 Skills (Learning Phase):
+
+- python Programming
+- cpp 
+- Basics of Artificial Intelligence & Machine Learning
+- Problem Solving
+
+📌 I am continuously learning and improving my technical skills and will be uploading my projects here on GitHub.
+
